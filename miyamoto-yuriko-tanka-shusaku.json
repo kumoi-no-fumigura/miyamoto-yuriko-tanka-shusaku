@@ -23,11 +23,13 @@
    "url": "https://www.aozora.gr.jp/cards/000311/card16010.html"
   }
  ],
- "status": "未校正",
+ "status": "下校正済み",
  "license": {
   "text": "CC0 1.0"
  },
- "translation": null,
+ "translation": {
+  "count": 39
+ },
  "blocks": [
   {
    "id": "miyamoto-yuriko-tanka-shusaku-000001",
@@ -717,7 +719,7 @@
   "blocks": 39,
   "chars": 1005,
   "poems": 39,
-  "yaku": 0,
+  "yaku": 39,
   "editions": 1,
   "updated": "2026-11-22",
   "updated_at": "2026-11-22T03:24:44+09:00"
